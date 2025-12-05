@@ -1,0 +1,197 @@
+/* app.wxss */
+page {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #ff6b6b;
+  margin: 20rpx 0;
+}
+
+.button {
+  background-color: #feca57;
+  color: white;
+  border-radius: 20rpx;
+  border: 3px solid #feca57;
+  padding: 15rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+  width: 240rpx;
+  height: 120rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20rpx;
+}
+
+.button:hover {
+  background-color: #ff9ff3;
+  border-color: #ff9ff3;
+}
+
+.button:active {
+  background-color: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+.score-label {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #4ecdc4;
+  background-color: white;
+  border-radius: 30rpx;
+  padding: 20rpx 40rpx;
+  border: 4rpx solid #4ecdc4;
+  margin: 20rpx 0;
+}
+
+.question-label {
+  font-size: 72rpx;
+  font-weight: bold;
+  color: #95e1d3;
+  background-color: white;
+  border-radius: 40rpx;
+  padding: 40rpx 80rpx;
+  border: 6rpx solid #95e1d3;
+  margin: 40rpx 0;
+  text-align: center;
+}
+
+.feedback-label {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #ff6b6b;
+  background-color: white;
+  border-radius: 40rpx;
+  border: 6rpx solid #ff6b6b;
+  padding: 40rpx;
+  text-align: center;
+  margin: 20rpx 0;
+  width: 100%;
+  max-width: 720rpx;
+  min-height: 200rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 40rpx;
+  background-color: #e0e0e0;
+  border-radius: 20rpx;
+  margin: 20rpx 0;
+  overflow: hidden;
+}
+
+.progress-bar-inner {
+  height: 100%;
+  background-color: #4ecdc4;
+  border-radius: 20rpx;
+  transition: width 0.3s ease;
+}
+
+.operation-buttons {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  margin: 20rpx 0;
+}
+
+.operation-button {
+  background-color: #4ecdc4;
+  color: white;
+  border-radius: 24rpx;
+  border: 4rpx solid #4ecdc4;
+  padding: 10rpx 20rpx;
+  font-size: 28rpx;
+  font-weight: bold;
+  margin-left: 20rpx;
+  width: 160rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.operation-button:hover {
+  background-color: #26de81;
+  border-color: #26de81;
+}
+
+.answer-buttons {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 40rpx 0;
+}
+
+.answer-button {
+  background-color: #feca57;
+  color: white;
+  border-radius: 40rpx;
+  border: 6rpx solid #feca57;
+  padding: 30rpx;
+  font-size: 48rpx;
+  font-weight: bold;
+  margin: 20rpx;
+  width: 240rpx;
+  height: 160rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.answer-button:hover {
+  background-color: #ff9ff3;
+  border-color: #ff9ff3;
+}
+
+.answer-button:active {
+  background-color: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+.character-label {
+  width: 300rpx;
+  height: 300rpx;
+  background-color: white;
+  border-radius: 150rpx;
+  border: 6rpx solid #ff6b6b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20rpx 0;
+  font-size: 20rpx;
+  text-align: center;
+}
+
+.animation-label {
+  width: 100%;
+  max-width: 800rpx;
+  min-height: 200rpx;
+  background-color: white;
+  border-radius: 40rpx;
+  border: 6rpx solid #95e1d3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20rpx 0;
+  font-size: 48rpx;
+  text-align: center;
+  padding: 20rpx;
+  box-sizing: border-box;
+}

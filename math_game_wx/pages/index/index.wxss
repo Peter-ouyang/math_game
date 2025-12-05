@@ -1,0 +1,83 @@
+/* index.wxss */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background-color: #f0f8ff;
+}
+
+.title {
+  font-size: 60rpx;
+  font-weight: bold;
+  color: #ff6b6b;
+  margin-bottom: 60rpx;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #4ecdc4;
+  margin-bottom: 40rpx;
+  text-align: center;
+}
+
+.game-modes-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 600rpx;
+}
+
+.game-mode-button {
+  background-color: #feca57;
+  color: white;
+  border-radius: 30rpx;
+  border: 4rpx solid #feca57;
+  padding: 30rpx;
+  font-size: 36rpx;
+  font-weight: bold;
+  width: 100%;
+  margin-bottom: 30rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 140rpx;
+}
+
+.game-mode-button:active {
+  background-color: #ff9ff3;
+  border-color: #ff9ff3;
+}
+
+.parent-monitor-entry {
+  margin-top: 60rpx;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.parent-monitor-button {
+  background-color: #feca57;
+  color: white;
+  border-radius: 24rpx;
+  border: 4rpx solid #feca57;
+  padding: 20rpx 40rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+  width: 240rpx;
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parent-monitor-button:active {
+  background-color: #ff9ff3;
+  border-color: #ff9ff3;
+}

@@ -1,0 +1,60 @@
+<!--game.wxml-->
+<view class="container">
+  <!-- 游戏时长显示 -->
+  <view class="game-info">
+    <view class="duration-label">游戏时长: {{formattedDuration}}</view>
+    
+    <!-- 操作按钮 -->
+    <view class="operation-buttons">
+      <button class="operation-button" bindtap="onMainMenu">主菜单</button>
+      <button class="operation-button" bindtap="onResetGame">重新开始</button>
+      <button class="operation-button" bindtap="onParentMonitor">家长监控</button>
+    </view>
+  </view>
+  
+  <!-- 游戏进度条 -->
+  <view class="progress-bar">
+    <view class="progress-bar-inner" style="width: {{progressPercentage}}%"></view>
+  </view>
+  
+  <!-- 分数和等级显示 -->
+  <view class="score-level">
+    得分: {{score}}  等级: {{level}}
+  </view>
+  
+  <!-- 卡通人物显示 -->
+  <view class="character-display">
+    <view class="character">
+      <view class="character-emoji">{{currentCharacterEmoji}}</view>
+      <view class="character-name">{{currentCharacterName}}</view>
+    </view>
+  </view>
+  
+  <!-- 反馈信息 -->
+  <view wx:if="{{showFeedback}}" class="feedback-label" style="color: {{feedbackColor}}">
+    {{feedbackText}}
+  </view>
+  
+  <!-- 问题显示 -->
+  <view class="question-display">
+    {{currentQuestion}}
+  </view>
+  
+  <!-- 动画显示区域 -->
+  <view class="animation-area">
+    {{animationContent}}
+  </view>
+  
+  <!-- 答案按钮 -->
+  <view class="answer-buttons">
+    <button 
+      wx:for="{{answerOptions}}" 
+      wx:key="index" 
+      class="answer-button"
+      bindtap="onAnswerSelect"
+      data-answer="{{item}}"
+    >
+      {{item}}
+    </button>
+  </view>
+</view>

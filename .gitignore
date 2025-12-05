@@ -1,0 +1,37 @@
+# Python编译生成的文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 打包生成的文件
+build/
+dist/
+*.spec
+
+# 临时文件
+*.tmp
+*.temp
+
+# IDE相关文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows相关文件
+Thumbs.db
+.DS_Store
+
+# 测试文件
+.pytest_cache/
+
+# 日志文件
+*.log
+logs/
+
+# 环境变量文件
+.env
+.env.local
+.env.development
+.env.test
+.env.production

@@ -1,0 +1,44 @@
+<!--parent.wxml-->
+<view class="container">
+  <!-- 页面标题 -->
+  <view class="title">家长监控</view>
+  
+  <!-- 监控数据显示区域 -->
+  <view class="monitor-data">
+    <view class="data-item">
+      <view class="data-label">游戏开始时间</view>
+      <view class="data-value">{{parentData.startTime}}</view>
+    </view>
+    
+    <view class="data-item">
+      <view class="data-label">当前游戏时长</view>
+      <view class="data-value">{{formattedDuration}}</view>
+    </view>
+    
+    <view class="data-item">
+      <view class="data-label">游戏模式</view>
+      <view class="data-value">{{parentData.gameMode.length > 0 ? parentData.gameMode.join(', ') : '无'}}</view>
+    </view>
+    
+    <view class="data-item">
+      <view class="data-label">正确答案</view>
+      <view class="data-value">{{parentData.correctAnswers}}</view>
+    </view>
+    
+    <view class="data-item">
+      <view class="data-label">总答案数</view>
+      <view class="data-value">{{parentData.totalAnswers}}</view>
+    </view>
+    
+    <view class="data-item">
+      <view class="data-label">正确率</view>
+      <view class="data-value">{{accuracy}}%</view>
+    </view>
+  </view>
+  
+  <!-- 返回按钮 -->
+  <view class="button-container">
+    <button class="back-button" bindtap="onBackGame">返回游戏</button>
+    <button class="back-button" bindtap="onBackMain">返回主菜单</button>
+  </view>
+</view>

@@ -1,0 +1,31 @@
+<!--index.wxml-->
+<view class="container">
+  <!-- 游戏标题 -->
+  <view class="title">数学学习小游戏</view>
+  
+  <!-- 选择游戏模式标题 -->
+  <view class="subtitle">选择游戏模式</view>
+  
+  <!-- 游戏模式按钮网格 -->
+  <view class="game-modes-grid">
+    <button 
+      wx:for="{{gameModes}}" 
+      wx:key="index" 
+      class="game-mode-button"
+      bindtap="onGameModeSelect"
+      data-mode="{{item}}"
+    >
+      {{item}}
+    </button>
+  </view>
+  
+  <!-- 家长监控入口 -->
+  <view class="parent-monitor-entry">
+    <button 
+      class="parent-monitor-button"
+      bindtap="onParentMonitor"
+    >
+      家长监控
+    </button>
+  </view>
+</view>
